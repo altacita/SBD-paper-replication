@@ -33,16 +33,6 @@ sbd-paper-replication/
 
 ```
 
----
-
-## ⚠️ Status Kode & Peringatan Data
-
-* **Sudah dijalankan:** `sbd_lib.py`, `uji_lib.py`, `sintetis.py`, `demo_rekonstruksi.py`, `demo_ks_dan_metrik.py`, `komponen_numpy.py`, `uji_komponen.py`, dan `alur_lengkap_numpy.py`.
-* **Belum pernah dijalankan (baru cek sintaks):** `model_torch.py`, `latih_torch.py`, dan `ekstrak_mediapipe.py`. Pemegang berkas wajib menyiapkan waktu untuk *debugging*.
-* **Peringatan Data:** Data pada demo saat ini adalah **data buatan (SINTETIS)**, sehingga hasilnya tidak membuktikan klaim apa pun tentang paper asli. Setiap angka, tabel, dan grafik wajib diberi label **`SINTETIS`** atau **`NYATA`**.
-
----
-
 ## 🚀 Prasyarat & Instalasi
 
 1. Clone repositori ini:
@@ -108,12 +98,6 @@ python 04_training_eval/latih_torch.py --demo
 * **Panduan [P]:** `2. [P] Panduan Paper SBD.pdf` (Panduan Pemula)
 * **Panduan [L]:** `3. [L] Lanjutan Panduan SBD.pdf` (Panduan Lanjutan)
 * **Panduan [G]:** `4. [G] Gambar Arsitektur Panduan Paper SBD.pdf` (Bedah Gambar 2)
-* **Dokumen Tim:** Brief & Pembagian Tugas Project SBD, serta Lembar Quality Control (QC) di folder `docs/` / Google Drive bersama.
-
-```
-
----
-
-**Tips:** Ganti `<username>/<nama-repo>` di bagian instalasi dengan alamat repositori GitHub kalian yang sebenarnya. Kalau kamu butuh file **`requirements.txt`** atau **`.gitignore`** juga, tinggal bilang saja!
+* **Dokumen Tim:** Brief & Pembagian Tugas Project SBD pada Google Drive bersama di folder Rancangan Project/Project 1: SBD.
 
 ```
